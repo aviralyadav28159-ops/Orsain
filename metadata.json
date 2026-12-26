@@ -1,0 +1,6 @@
+{
+  "name": "ORSAIN",
+  "description": "High-contrast digital flagship for oversized heavyweight hoodies, architectural selvedge denim, and custom steel hardware.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
